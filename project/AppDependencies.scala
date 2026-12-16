@@ -2,7 +2,7 @@ import play.sbt.PlayImport.ws
 import sbt.*
 
 object AppDependencies {
-  val hmrcBootstrapVersion = "10.7.0"
+  val hmrcBootstrapVersion = "10.10.0"
   val playVersion = "play-30"
   val hmrc = "uk.gov.hmrc"
 
